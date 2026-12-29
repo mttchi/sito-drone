@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quota 120</title>
+<meta name="claude:search" content="Sito vetrina in italiano per foto e video aerei girati con il drone. Copertina a tutto schermo con montagne sopra la nebbia, galleria fotografica ingrandibile, video, presentazione e collegamenti social. Stile scuro e cinematografico. Portfolio personale, drone portfolio website.">
+<meta name="description" content="Fotografie e video aerei girati con il drone.">
+<meta name="theme-color" content="#0c1a1e">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header>
+  <a href="#inizio" data-t="nome">Quota 120</a>
+  <nav aria-label="Principale"><a href="#foto">Foto</a><a href="#video">Video</a><a href="#chi-sono">Chi sono</a><a href="#contatti">Contatti</a></nav>
+</header>
+<main>
+  <section id="inizio">
+    <img src="foto/copertina.jpg" alt="Cresta montuosa che emerge da un mare di nebbia all'alba" fetchpriority="high">
+    <svg viewBox="0 0 200 60" aria-hidden="true">
+      <g fill="none" stroke="#0c1a1e" stroke-linecap="round"><path d="M78 27 34 17M122 27l44-10M82 33 52 24M118 33l30-9" stroke-width="5"/><path d="M80 38 70 55M120 38l10 17" stroke-width="3"/></g>
+      <g fill="#0c1a1e"><path d="M76 25q6-8 24-8t24 8l-4 13q-20 6-40 0z"/><rect x="29" y="10" width="10" height="13" rx="3"/><rect x="161" y="10" width="10" height="13" rx="3"/><rect x="90" y="38" width="20" height="13" rx="5"/></g>
+      <g fill="#0c1a1e" opacity=".5"><ellipse cx="34" cy="9" rx="32" ry="2.2"/><ellipse cx="166" cy="9" rx="32" ry="2.2"/></g>
+      <circle cx="100" cy="45" r="3.6" fill="#8fb3bd"/><circle cx="83" cy="29" r="1.8" fill="#ff7d66"/><circle cx="117" cy="29" r="1.8" fill="#ff7d66"/>
+    </svg>
+    <div><h1 data-t="nome">Quota 120</h1><p data-t="intro"></p><a class="btn" href="#foto">Guarda le foto</a></div>
+  </section>
+  <section id="foto" class="band"><h2>Foto</h2><div id="griglia"></div><p id="avviso"></p></section>
+  <section id="video" class="band"><h2>Video</h2><div id="lista"></div></section>
+  <section id="chi-sono" class="band"><h2>Chi sono</h2><div id="bio"></div></section>
+  <section id="contatti" class="band"><h2>Ci vediamo lassù</h2><p>Le nuove uscite passano prima dai social. Per una domanda o un posto da suggerire, scrivimi lì.</p><div id="social"></div></section>
+</main>
+<footer class="band"><span data-t="nome">Quota 120</span><a href="#inizio">Torna in cima</a></footer>
+<dialog id="visore" aria-label="Foto ingrandita">
+  <img alt=""><p aria-live="polite"></p>
+  <button id="prec" aria-label="Foto precedente">←</button><button id="succ" aria-label="Foto successiva">→</button><button id="chiudi" aria-label="Chiudi">✕</button>
+</dialog>
+<noscript><p class="band">Per vedere foto e video attiva JavaScript.</p></noscript>
+<script src="contenuti.js"></script>
+<script src="sito.js"></script>
+</body>
+</html>
